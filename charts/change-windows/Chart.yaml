@@ -5,3 +5,7 @@ type: application
 version: 0.1.0
 appVersion: "0.1.0"
 kubeVersion: ">=1.30.0-0"
+annotations:
+  artifacthub.io/changes: |-
+    - kind: added
+      description: Support configuring the manager Deployment revisionHistoryLimit via manager.revisionHistoryLimit

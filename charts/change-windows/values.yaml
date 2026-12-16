@@ -80,6 +80,9 @@ manager:
   # -- Amount of replicas
   replicaCount: 1
 
+  # -- (integer, null) Number of old ReplicaSets to retain for rollbacks (Kubernetes defaults to 10 when unset)
+  revisionHistoryLimit: # @schema type: [integer, null]; minimum: 0
+
   image:
     # -- Set the image registry
     registry: ghcr.io

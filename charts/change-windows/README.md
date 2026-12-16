@@ -223,6 +223,7 @@ The following Values are available for this chart.
 | manager.readinessProbe | object | `{"httpGet":{"path":"/readyz","port":8081}}` | Configure the readiness probe using Deployment probe spec |
 | manager.replicaCount | int | `1` | Amount of replicas |
 | manager.resources | object | `{}` | Set the resource requests/limits |
+| manager.revisionHistoryLimit | integer, null | `nil` | Number of old ReplicaSets to retain for rollbacks (Kubernetes defaults to 10 when unset) |
 | manager.securityContext | object | `{"allowPrivilegeEscalation":false,"capabilities":{"drop":["ALL"]},"enabled":true,"readOnlyRootFilesystem":true,"runAsNonRoot":true,"runAsUser":1000}` | Set the securityContext for the container |
 | manager.tolerations | list | `[]` | Set list of tolerations |
 | manager.topologySpreadConstraints | list | `[]` | Set topology spread constraints |
